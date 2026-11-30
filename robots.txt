@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://sofialab.github.io/sitemap.xml
+Sitemap: https://sofialab.org/sitemap.xml
