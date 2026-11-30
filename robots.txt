@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://sofialab.github.io/sitemap.xml
