@@ -26,5 +26,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-The **Social and Family Influences on Ageing Lab (SOFIA Lab)** will lead research on the social and family dimensions of ageing, in order to increase the quality of life of older adults and their families and inform effective social policy. SOFIA Lab will be launched in mid-2027 at the Department of Applied Social Sciences, The Hong Kong Polytechnic University.
+Population ageing is a fundamental challenge for many societies around the world. There is a 
+growing awareness that the study of social and family influences on ageing is critical to answering 
+this challenge effectively. For example, older adults’ friends or family members may be best placed 
+to motivate them to sustain participation in an exercise program designed to prevent falls.
 
+The **Social and Family Influences on Ageing Lab (SOFIA Lab)** aims to improve the quality of life of older adults and their families and inform effective social policy through applied social science research. SOFIA Lab is led by Prof. Jeremy Lim-Soh at the Department of Applied Social Sciences, The Hong Kong Polytechnic University. The lab will be launched in mid-2027 with fully funded postdoctoral, research assistant, and PhD positions. Application details will be announced on this space in early 2027.
