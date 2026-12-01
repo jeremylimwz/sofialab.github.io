@@ -1,81 +1,22 @@
 ---
 layout: page
-title: project 1
-description: with background image
+title: Grandparenting and Caregiving Exchanges in Sandwiched Families (GRACES)
+description: 
 img: assets/img/12.jpg
 importance: 1
-category: work
-related_publications: true
+category: funded projects
+related_publications: false
 ---
 
-Every project has a beautiful feature showcase page.
-It's easy to include images in a flexible 3-column grid format.
-Make your photos 1/3, 2/3, or full width.
+This study aims to describe various aspects of sandwiched families in the Singaporean context, including intergenerational coresidence, residential proximity, and various types ofexchanges including financial, instrumental, and socio-emotional exchanges. The study will also examine a new angle on sandwiched families by asking grandparents about their perspectives on intergenerational exchanges. This will enable a greater understanding of how grandparents’ characteristics, family values, and generative concern shape their approach to grandparenting, their contributions to the family formation of their adult children, and their expectations of caregiving from adult children. Furthermore, this study will investigate negative as well as positive aspects of sandwiched families by seeking to understand how grandparenting and caregiving form part of a package of intergenerational exchanges, how such exchanges promote fertility and ageing-in-place, and what housing policies can promote such exchanges. Collecting data about grandparents’ exchanges with each of their adult children and grandchildren will provide insights on within-family differences in exchanges (i.e., differences among multiple children or grandchildren within the same family), such as “which child” or “which grandchild” get more support, compared to others.
 
-To give your project a background in the portfolio page, just add the img tag to the front matter like so:
-
-    ---
-    layout: page
-    title: project
-    description: a project with a background image
-    img: /assets/img/12.jpg
-    ---
+GRACES is hosted at Duke-NUS Medical School, National University of Singapore. I was the PI of GRACES from 2023 to 2026 and led the grant application, fieldwork, and analysis. In 2026, I transitioned from a postdoctoral position in Singapore to a professorship in Hong Kong. In line with the grant rules, my capacity was changed to Co-I. GRACES is now in the final reporting phase.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/3.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/graces_team.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Caption photos easily. On the left, a road goes through a tunnel. Middle, leaves artistically fall in a hipster photoshoot. Right, in another hipster photoshoot, a lumberjack grasps a handful of pine needles.
+    The GRACES team during fieldwork in 2025 :)
 </div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/5.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    This image can also have a caption. It's like magic.
-</div>
-
-You can also put regular text between your rows of images, even citations {% cite einstein1950meaning %}.
-Say you wanted to write a bit about your project before you posted the rest of the images.
-You describe how you toiled, sweated, _bled_ for your project, and then... you reveal its glory in the next row of images.
-
-<div class="row justify-content-sm-center">
-    <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    You can also have artistically styled 2/3 + 1/3 images, like these.
-</div>
-
-The code is simple.
-Just wrap your images with `<div class="col-sm">` and place them inside `<div class="row">` (read more about the <a href="https://getbootstrap.com/docs/4.4/layout/grid/">Bootstrap Grid</a> system).
-To make images responsive, add `img-fluid` class to each; for rounded corners and shadows use `rounded` and `z-depth-1` classes.
-Here's the code for the last row of images above:
-
-{% raw %}
-
-```html
-<div class="row justify-content-sm-center">
-  <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/6.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-4 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-```
-
-{% endraw %}
