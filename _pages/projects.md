@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: what we wake up for!
+description: 
 nav: true
 nav_order: 2
 display_categories: [funded projects, other projects]
