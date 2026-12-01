@@ -1,4 +1,15 @@
-# al-folio
+# SOFIA Lab website
+| Site title, URL, settings | [`_config.yml`](_config.yml) |
+| Home page text and photo | [`_pages/about.md`](_pages/about.md) |
+
+| People page list | [`_pages/profiles.md`](_pages/profiles.md) |
+| A person's bio | `_pages/<name>.md` |
+| Images (upload here) | [`assets/img/`](assets/img) |
+
+| Publications | [`_bibliography/papers.bib`](_bibliography/papers.bib) |
+| Email and social icons | [`_data/socials.yml`](_data/socials.yml) |
+
+| Deploy settings | [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) |
 
 <div align="center">
 
