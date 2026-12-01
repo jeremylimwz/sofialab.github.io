@@ -4,6 +4,4 @@ My research furthers the study of family caregiving by investigating how it is m
 
 I am passionate about teaching person-centric quantitative methods including Latent Class Analysis and Group-Based Trajectory Modelling. Such methods look beyond population averages to highlight different individual experiences, be it in caregiving, mental health, social networks, or financial vulnerability. These methods inform the development of policies that are sensitive to diversity.
 
-If you’d like to collaborate, I look forward to connecting with you on Linkedin!
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+# Link to your social media connections, too. This theme is set up to use [Font Awesome icons] (https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
