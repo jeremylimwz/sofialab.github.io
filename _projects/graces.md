@@ -18,5 +18,5 @@ GRACES is hosted at Duke-NUS Medical School, National University of Singapore. P
     </div>
 </div>
 <div class="caption">
-    The GRACES team during fieldwork in 2025 :)
+    The GRACES team during the fieldwork phase in 2025
 </div>
