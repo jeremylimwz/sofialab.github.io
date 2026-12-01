@@ -2,7 +2,7 @@
 layout: page
 title: Caregiving Networks Collaboration (CareNet)
 description: 
-img: assets/img/3.jpg
+img: assets/img/12.jpg
 importance: 2
 category: other projects
 giscus_comments: false
