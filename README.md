@@ -1,4 +1,5 @@
 # SOFIA Lab website
+
 | Site title, URL, settings | [`_config.yml`](_config.yml) |
 | Home page text and photo | [`_pages/about.md`](_pages/about.md) |
 
@@ -62,7 +63,7 @@ Want to learn more about Jekyll? Check out [this tutorial](https://www.taniarasc
 
 <!--ts-->
 
-- [al-folio](#al-folio)
+- [SOFIA Lab website](#sofia-lab-website)
   - [Getting started](#getting-started)
   - [Table Of Contents](#table-of-contents)
   - [Installing and Deploying](#installing-and-deploying)
