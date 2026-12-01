@@ -2,7 +2,7 @@
 layout: page
 title: Grandparenting and Caregiving Exchanges in Sandwiched Families (GRACES)
 description: 
-img: assets/img/12.jpg
+img: assets/img/3.jpg
 importance: 1
 category: funded projects
 related_publications: false
