@@ -12,7 +12,7 @@ profiles:   # create one content file for each profile inside _pages/
     content: jeremy.md
     image_circular: false
   - align: left
-    image: hiring.jpg
+    image: 
     content: hiring.md
     image_circular: false
 
